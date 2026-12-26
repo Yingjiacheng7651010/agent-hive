@@ -1,0 +1,2 @@
+# Preserve the SHA-256 of generated acceptance artifacts across platforms.
+runtime/evidence/live-2026-12-26/03-success/accepted/*.py -text
