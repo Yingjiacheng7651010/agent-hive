@@ -1,0 +1,16 @@
+{
+  "name": "agent-hive",
+  "version": "0.3.0",
+  "description": "Coordinate complex goals through planning, bounded delegation, verification, and evidence-based delivery.",
+  "author": {
+    "name": "Yingjiacheng7651010"
+  },
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "delegation",
+    "verification",
+    "workflow",
+    "agent-skills"
+  ]
+}

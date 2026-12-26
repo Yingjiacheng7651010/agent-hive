@@ -1,0 +1,20 @@
+{
+  "staged_generated_tests": {
+    "exit": 0,
+    "output": "test_boiling_point (test_temperature.TestCelsiusToFahrenheit.test_boiling_point) ... ok\ntest_fractional_input (test_temperature.TestCelsiusToFahrenheit.test_fractional_input) ... ok\ntest_freezing_point (test_temperature.TestCelsiusToFahrenheit.test_freezing_point) ... ok\ntest_negative_crossover (test_temperature.TestCelsiusToFahrenheit.test_negative_crossover) ... ok\ntest_result_is_numeric (test_temperature.TestCelsiusToFahrenheit.test_result_is_numeric) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK"
+  },
+  "integrated_generated_tests": {
+    "exit": 0,
+    "output": "test_boiling_point (test_temperature.TestCelsiusToFahrenheit.test_boiling_point) ... ok\ntest_fractional_input (test_temperature.TestCelsiusToFahrenheit.test_fractional_input) ... ok\ntest_freezing_point (test_temperature.TestCelsiusToFahrenheit.test_freezing_point) ... ok\ntest_negative_crossover (test_temperature.TestCelsiusToFahrenheit.test_negative_crossover) ... ok\ntest_result_is_numeric (test_temperature.TestCelsiusToFahrenheit.test_result_is_numeric) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK"
+  },
+  "independent_checks": {
+    "exit": 0,
+    "output": "6 independent checks passed"
+  },
+  "hashes_verified": true,
+  "integrated_files": [
+    "temperature.py",
+    "test_temperature.py"
+  ],
+  "note": "Only fictional isolated project changed; no original project source modified."
+}

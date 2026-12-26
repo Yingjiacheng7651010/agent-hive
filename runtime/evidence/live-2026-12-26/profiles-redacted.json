@@ -1,0 +1,16 @@
+{
+  "reviewer": "admin",
+  "max_calls": 6,
+  "repair_rounds": 0,
+  "concurrency": 1,
+  "profiles": {
+    "admin": {
+      "kind": "codex-cli",
+      "model": "gpt-5.6-luna"
+    },
+    "deepseek": {
+      "kind": "openai-chat",
+      "model": "deepseek-flash"
+    }
+  }
+}

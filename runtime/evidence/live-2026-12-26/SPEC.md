@@ -1,0 +1,1 @@
+A local temperature tool must expose celsius_to_fahrenheit(celsius). Return numeric celsius*9/5+32. It must accept positive, negative and fractional numeric inputs. No external libraries, no file I/O, no network. Unit tests must cover 0, 100, -40 and 12.5. All files must be UTF-8.

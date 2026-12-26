@@ -1,0 +1,10 @@
+{
+  "goal": "Create a tiny calculator with an independently reviewed test",
+  "architecture": "calculator.py exposes add(a,b); test_calculator.py tests the public function. Shared project specification is the source of truth. Chief integrates after review and real test execution.",
+  "shared_docs": ["SPEC.md"],
+  "tasks": [
+    {"id": "implementation", "worker": "implementer", "objective": "Implement add(a,b)", "depends_on": [], "inputs": [], "outputs": ["calculator.py"], "acceptance": ["Function returns the sum"]},
+    {"id": "notes", "worker": "writer", "objective": "Write usage notes from shared specification", "depends_on": [], "inputs": [], "outputs": ["NOTES.md"], "acceptance": ["Notes include the shared specification"]},
+    {"id": "tests", "worker": "writer", "objective": "Write independent test using accepted calculator output", "depends_on": ["implementation"], "inputs": [], "outputs": ["test_calculator.py"], "acceptance": ["Tests add(2,3) equals 5"]}
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "deterministic ledger + existing CLI, no model or paid API",
+  "records": [
+    {
+      "step": "initial",
+      "state": {
+        "mode": "execute",
+        "ready": [
+          "search"
+        ],
+        "active": [],
+        "passed": [],
+        "waiting": {
+          "verify": "prerequisite not passed"
+        },
+        "blocked": {},
+        "all_passed_recorded": false,
+        "note": "Recorded state only; real evidence and permission require independent verification."
+      }
+    },
+    {
+      "command": [
+        "python",
+        "demo/search.py",
+        "nonexistent-marker"
+      ],
+      "exit_code": 0,
+      "output": []
+    },
+    {
+      "step": "failure blocks dependent",
+      "state": {
+        "mode": "execute",
+        "ready": [
+          "search"
+        ],
+        "active": [],
+        "passed": [],
+        "waiting": {
+          "verify": "prerequisite not passed"
+        },
+        "blocked": {},
+        "all_passed_recorded": false,
+        "note": "Recorded state only; real evidence and permission require independent verification."
+      }
+    },
+    {
+      "command": [
+        "python",
+        "demo/search.py",
+        "Python"
+      ],
+      "exit_code": 0,
+      "output": [
+        {
+          "source": "chat.md",
+          "line": 3,
+          "text": "Python \u9002\u5408\u5236\u4f5c\u8f7b\u91cf\u79bb\u7ebf\u5de5\u5177\u3002"
+        },
+        {
+          "source": "project.md",
+          "line": 3,
+          "text": "Python \u662f\u6d4b\u8bd5\u9879\u76ee\u4f7f\u7528\u7684\u5f00\u53d1\u8bed\u8a00\u3002"
+        }
+      ]
+    },
+    {
+      "step": "repair accepted",
+      "state": {
+        "mode": "execute",
+        "ready": [
+          "verify"
+        ],
+        "active": [],
+        "passed": [
+          "search"
+        ],
+        "waiting": {},
+        "blocked": {},
+        "all_passed_recorded": false,
+        "note": "Recorded state only; real evidence and permission require independent verification."
+      }
+    },
+    {
+      "step": "final",
+      "state": {
+        "mode": "execute",
+        "ready": [],
+        "active": [],
+        "passed": [
+          "search",
+          "verify"
+        ],
+        "waiting": {},
+        "blocked": {},
+        "all_passed_recorded": true,
+        "note": "Recorded state only; real evidence and permission require independent verification."
+      }
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "scope": "local deterministic process fixtures, not AI models",
+  "state": {
+    "goal": "Create a tiny calculator with an independently reviewed test",
+    "status": "staged_for_chief",
+    "architecture_review": {
+      "approved": true,
+      "findings": []
+    },
+    "final_review": {
+      "approved": true,
+      "findings": []
+    },
+    "waves": [
+      [
+        "implementation",
+        "notes"
+      ],
+      [
+        "tests"
+      ]
+    ],
+    "tasks": {
+      "implementation": {
+        "status": "reviewed",
+        "worker": "implementer",
+        "reviewer": "admin",
+        "attempts": [
+          {
+            "number": 1,
+            "review": {
+              "approved": false,
+              "findings": [
+                "add must return the sum, not the difference"
+              ]
+            }
+          },
+          {
+            "number": 2,
+            "review": {
+              "approved": true,
+              "findings": []
+            }
+          }
+        ],
+        "summary": "Fixture proposal; not an AI model.",
+        "output_sha256": {
+          "calculator.py": "ba1a531f581d2e6094e978ed6f7aca7a8d92eeb62c6e7ad73ee692f7f18bc772"
+        },
+        "package": "packages/implementation"
+      },
+      "notes": {
+        "status": "reviewed",
+        "worker": "writer",
+        "reviewer": "admin",
+        "attempts": [
+          {
+            "number": 1,
+            "review": {
+              "approved": true,
+              "findings": []
+            }
+          }
+        ],
+        "summary": "Fixture proposal; not an AI model.",
+        "output_sha256": {
+          "NOTES.md": "f347c4e29515f07d5953e264b57a256849bb5a3bc31575fdc4245ff57bf70708"
+        },
+        "package": "packages/notes"
+      },
+      "tests": {
+        "status": "reviewed",
+        "worker": "writer",
+        "reviewer": "admin",
+        "attempts": [
+          {
+            "number": 1,
+            "review": {
+              "approved": true,
+              "findings": []
+            }
+          }
+        ],
+        "summary": "Fixture proposal; not an AI model.",
+        "output_sha256": {
+          "test_calculator.py": "7db4edff2fe2363d0a46c2e76a5f235ccc7872af279b43c93b5dacd7ffc85f2e"
+        },
+        "package": "packages/tests"
+      }
+    },
+    "profiles": {
+      "admin": {
+        "kind": "command",
+        "configured_model": "fixture-admin"
+      },
+      "implementer": {
+        "kind": "command",
+        "configured_model": "fixture-implementer"
+      },
+      "writer": {
+        "kind": "command",
+        "configured_model": "fixture-writer"
+      }
+    },
+    "calls": [
+      {
+        "number": 1,
+        "profile": "admin",
+        "stage": "architecture_review",
+        "task": null,
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      },
+      {
+        "number": 2,
+        "profile": "implementer",
+        "stage": "work",
+        "task": "implementation",
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      },
+      {
+        "number": 3,
+        "profile": "writer",
+        "stage": "work",
+        "task": "notes",
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      },
+      {
+        "number": 4,
+        "profile": "admin",
+        "stage": "task_review",
+        "task": "notes",
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      },
+      {
+        "number": 5,
+        "profile": "admin",
+        "stage": "task_review",
+        "task": "implementation",
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      },
+      {
+        "number": 6,
+        "profile": "implementer",
+        "stage": "work",
+        "task": "implementation",
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      },
+      {
+        "number": 7,
+        "profile": "admin",
+        "stage": "task_review",
+        "task": "implementation",
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      },
+      {
+        "number": 8,
+        "profile": "writer",
+        "stage": "work",
+        "task": "tests",
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      },
+      {
+        "number": 9,
+        "profile": "admin",
+        "stage": "task_review",
+        "task": "tests",
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      },
+      {
+        "number": 10,
+        "profile": "admin",
+        "stage": "final_review",
+        "task": null,
+        "status": "returned",
+        "tokens": null,
+        "reported_model": null
+      }
+    ],
+    "integration": "staged only; chief must inspect and run real acceptance tests"
+  },
+  "staged_real_test": {
+    "exit_code": 0,
+    "output": "test_add (test_calculator.TestAdd.test_add) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+  }
+}

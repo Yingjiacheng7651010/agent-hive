@@ -1,0 +1,47 @@
+{
+  "reviewer": "admin",
+  "max_calls": 12,
+  "repair_rounds": 1,
+  "concurrency": 2,
+  "profiles": {
+    "admin": {
+      "kind": "codex-cli",
+      "model": "REPLACE_WITH_YOUR_AVAILABLE_CODEX_MODEL",
+      "env_allow": [
+        "HOME",
+        "USERPROFILE",
+        "CODEX_HOME",
+        "OPENAI_API_KEY"
+      ],
+      "timeout_seconds": 120
+    },
+    "implementer": {
+      "kind": "openai-chat",
+      "model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "max_tokens": 4096,
+      "timeout_seconds": 90
+    },
+    "writer": {
+      "kind": "gemini-cli",
+      "model": "REPLACE_WITH_YOUR_AVAILABLE_GEMINI_MODEL",
+      "env_allow": [
+        "HOME",
+        "USERPROFILE",
+        "GEMINI_API_KEY"
+      ],
+      "timeout_seconds": 120
+    },
+    "claude-example": {
+      "kind": "claude-cli",
+      "model": "REPLACE_WITH_YOUR_AVAILABLE_CLAUDE_MODEL",
+      "env_allow": [
+        "HOME",
+        "USERPROFILE",
+        "ANTHROPIC_API_KEY"
+      ],
+      "timeout_seconds": 120
+    }
+  }
+}

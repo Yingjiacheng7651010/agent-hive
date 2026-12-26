@@ -1,0 +1,20 @@
+{
+  "name": "agent-hive-marketplace",
+  "interface": {
+    "displayName": "Agent-Hive Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "agent-hive",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

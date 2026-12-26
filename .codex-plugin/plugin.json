@@ -1,0 +1,35 @@
+{
+  "name": "agent-hive",
+  "version": "0.3.0",
+  "description": "Coordinate complex goals through planning, bounded delegation, verification, and evidence-based delivery.",
+  "author": {
+    "name": "Yingjiacheng7651010"
+  },
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "delegation",
+    "verification",
+    "workflow",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent-Hive Lite",
+    "shortDescription": "Plan, execute, and verify",
+    "longDescription": "Coordinate nontrivial tasks with explicit goals, dependency-aware task planning, bounded collaboration, acceptance checks, and evidence-based delivery. Uses the host tools and permissions already available; does not install agents or grant new permissions.",
+    "developerName": "Yingjiacheng7651010",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use Agent-Hive Lite to plan, execute, and verify a complex task."
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/agent-hive.svg",
+    "logo": "./assets/agent-hive.svg"
+  }
+}

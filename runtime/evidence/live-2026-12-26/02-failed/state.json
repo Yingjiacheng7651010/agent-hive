@@ -1,0 +1,51 @@
+{
+  "goal": "Implement and independently review a pure Python temperature converter, using only the fictional spec.",
+  "status": "blocked",
+  "architecture_review": null,
+  "final_review": null,
+  "waves": [
+    [
+      "implementation"
+    ],
+    [
+      "tests"
+    ]
+  ],
+  "tasks": {
+    "implementation": {
+      "status": "pending",
+      "worker": "deepseek",
+      "reviewer": "admin",
+      "attempts": []
+    },
+    "tests": {
+      "status": "pending",
+      "worker": "deepseek",
+      "reviewer": "admin",
+      "attempts": []
+    }
+  },
+  "profiles": {
+    "admin": {
+      "kind": "codex-cli",
+      "configured_model": "gpt-6.3-astra"
+    },
+    "deepseek": {
+      "kind": "openai-chat",
+      "configured_model": "deepseek-flash"
+    }
+  },
+  "calls": [
+    {
+      "number": 1,
+      "profile": "admin",
+      "stage": "architecture_review",
+      "task": null,
+      "status": "failed",
+      "tokens": null,
+      "reported_model": null
+    }
+  ],
+  "integration": "staged only; chief must inspect and run real acceptance tests",
+  "reason": "command failed (exit 1; model unavailable)"
+}

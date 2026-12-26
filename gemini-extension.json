@@ -1,0 +1,5 @@
+{
+  "name": "agent-hive",
+  "version": "0.3.0",
+  "description": "Coordinate complex goals through planning, bounded delegation, verification, and evidence-based delivery."
+}

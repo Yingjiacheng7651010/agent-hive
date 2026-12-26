@@ -1,0 +1,27 @@
+name: Skill package checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python scripts/check_package.py
+      - run: python -m unittest discover -s runtime/tests -v
+      - run: python runtime/examples/run_demo.py
+      - run: python -m unittest discover -s scripts -p test_*.py -v
+      - run: python -m unittest -v
+        working-directory: demo
+      - run: python -m unittest -v
+        working-directory: demo-multi

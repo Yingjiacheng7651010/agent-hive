@@ -1,0 +1,6 @@
+interface:
+  display_name: "Agent-Hive Lite"
+  short_description: "Coordinate complex work from goal to proof"
+  icon_large: "./assets/agent-hive.svg"
+  brand_color: "#0F766E"
+  default_prompt: "Use $agent-hive to plan, execute, and verify my goal."

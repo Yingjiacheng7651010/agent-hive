@@ -1,0 +1,39 @@
+{
+  "goal": "Implement and independently review a pure Python temperature converter, using only the fictional spec.",
+  "architecture": "temperature.py exports celsius_to_fahrenheit(celsius) as a pure arithmetic function. test_temperature.py uses unittest and the public function only. Chief will independently execute the tests in the staged directory. Admin must review contracts and output without running external tools.",
+  "shared_docs": [
+    "SPEC.md"
+  ],
+  "tasks": [
+    {
+      "id": "implementation",
+      "worker": "deepseek",
+      "objective": "Implement exactly the pure function in the shared spec.",
+      "depends_on": [],
+      "inputs": [],
+      "outputs": [
+        "temperature.py"
+      ],
+      "acceptance": [
+        "celsius_to_fahrenheit is defined and accepts integer/fractional Celsius",
+        "Arithmetic celsius*9/5+32, no other dependencies or side effects"
+      ]
+    },
+    {
+      "id": "tests",
+      "worker": "deepseek",
+      "objective": "Write unittest acceptance tests using the accepted implementation and the specification.",
+      "depends_on": [
+        "implementation"
+      ],
+      "inputs": [],
+      "outputs": [
+        "test_temperature.py"
+      ],
+      "acceptance": [
+        "Tests cover 0,100,-40,12.5 exactly; use unittest and temperature.celsius_to_fahrenheit",
+        "No extra dependencies, network or file I/O"
+      ]
+    }
+  ]
+}

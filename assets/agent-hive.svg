@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Agent-Hive Lite emblem">
+  <rect width="64" height="64" rx="14" fill="#0F766E"/>
+  <path d="M32 18v14M12 46l20-14 20 14" fill="none" stroke="#99F6E4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="15" r="7" fill="#F0FDFA"/>
+  <circle cx="12" cy="46" r="5.5" fill="#F0FDFA"/>
+  <circle cx="32" cy="46" r="5.5" fill="#F0FDFA"/>
+  <circle cx="52" cy="46" r="5.5" fill="#F0FDFA"/>
+  <path d="M32 32v8.5" fill="none" stroke="#99F6E4" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
